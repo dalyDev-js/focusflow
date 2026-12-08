@@ -1,6 +1,6 @@
 {
   "name": "focusflow",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "private": true,
   "type": "module",
   "description": "FocusFlow, a Pomodoro-style focus timer Chrome extension (Manifest V3, TypeScript) with a landing page on Vercel.",

@@ -201,6 +201,9 @@ body.running .primary .i-pause { display: block; }
 .goal small { font-size: 11px; color: var(--muted); white-space: nowrap; }
 
 .keys { text-align: center; color: var(--dim); font-size: 10px; margin-top: 10px; white-space: nowrap; }
+.sig { text-align: center; color: var(--dim); font-size: 10px; margin: 6px 0 0; letter-spacing: 0.02em; }
+.sig a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--stroke-2); transition: color 0.2s, border-color 0.2s; }
+.sig a:hover { color: var(--text); border-color: var(--a1); }
 kbd { font: 600 10px/1 'Manrope', sans-serif; color: var(--muted); background: var(--glass-2); border: 1px solid var(--stroke); border-bottom-width: 2px; border-radius: 5px; padding: 2px 5px; margin: 0 1px; }
 
 /* ---------- settings ---------- */
